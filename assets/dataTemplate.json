@@ -16,35 +16,46 @@ data = {
 	}
 ],
 "students": [
-	{
-		"degree": "PhD Students / Alumni",
-		"students": [{
-		    "name": "Jiayang Li",
-			"degree": "PhD",
-     	    "year": "",
-            "placement": ""
-		},{
-		    "name": "Zijian Yang",
-			"degree": "PhD",
-     	    "year": "",
-            "placement": ""
-		},{
-		    "name": "Yechun Peng",
-			"degree": "PhD",
-     	    "year": "",
-            "placement": ""
-		},{
-			"name": "Zikai Li",
-			"degree": "PhD",
-     	    "year": "",
-            "placement": ""
-		},{
-			"name": "Zichun Dai",
-			"degree": "PhD",
-     	    "year": "",
-            "placement": ""
-		}
-	]},
+{
+	"degree": "PhD Students / Alumni",
+	"students": [{
+		"name": "Jiayi Wei",
+		"degree": "PhD",
+		"year": "",
+		"placement": "",
+		"homepage": "https://wei-1014.github.io/"
+	}, {
+		"name": "Jiayang Li",
+		"degree": "PhD",
+		"year": "",
+		"placement": "",
+		"homepage": "https://jaya-hci.github.io/"
+	}, {
+		"name": "Zijian Yang",
+		"degree": "PhD",
+		"year": "",
+		"placement": "",
+		"homepage": "https://mengbieryzj.github.io/"
+	}, {
+		"name": "Yechun Peng",
+		"degree": "PhD",
+		"year": "",
+		"placement": "",
+		"homepage": "https://leeshrrr.github.io/"
+	}, {
+		"name": "Zikai Li",
+		"degree": "PhD",
+		"year": "",
+		"placement": "",
+		"homepage": "https://weelzk.github.io/index.html"
+	}, {
+		"name": "Zichun Dai",
+		"degree": "PhD",
+		"year": "",
+		"placement": "",
+		"homepage": "https://diamonddai.github.io/personal-space/"
+	}]
+},
 		{
 			"degree": "MS Students / Alumni",
 			"students": [{

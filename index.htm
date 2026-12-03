@@ -81,11 +81,22 @@
                 <div class="medium-8 columns">
                   <div class="section bio">
                     <p>
-                      I am an Associate Professor at <a href="javascript:if(confirm(%27https://tjdi.tongji.edu.cn/  \n\nDo you want to open another page?%27))window.location=%27https://tjdi.tongji.edu.cn/%27" tppabs="https://tjdi.tongji.edu.cn/">the College of Design and Innovation</a>, Tongji University, Shanghai, China. My research interest is data-driven, human-computer interaction approaches to augmenting creativity.
+                      I am an Associate Professor at <a href="https://tjdi.tongji.edu.cn/">the College of Design and Innovation</a>, Tongji University, Shanghai, China. My research interest is data-driven, human-computer interaction approaches to augmenting creativity.
                     </p>
 
                     <p>
-                      I received my PhD from the School of Computer Science and Engineering at <a href="javascript:if(confirm(%27http://www.csu.edu.cn/    \n\nDo you want to open another page?%27))window.location=%27http://www.csu.edu.cn/%27" tppabs="http://www.csu.edu.cn/">Central South University</a>. I was a visiting scholar at <a href="javascript:if(confirm(%27https://vidi.cs.ucdavis.edu/  \n\nDo you want to open another page?%27))window.location=%27https://vidi.cs.ucdavis.edu/%27" tppabs="https://vidi.cs.ucdavis.edu/">Visualization & Interface Design Innovation Lab </a> at <a href="javascript:if(confirm(%27https://www.ucdavis.edu/ \n\nDo you want to open another page?%27))window.location=%27https://www.ucdavis.edu/%27" tppabs="https://www.ucdavis.edu/">University of California, Davis</a>, where I worked with Professor <a href="javascript:if(confirm(%27https://web.cs.ucdavis.edu/~ma/  \n\nDo you want to open another page?%27))window.location=%27https://web.cs.ucdavis.edu/~ma/%27" tppabs="https://web.cs.ucdavis.edu/~ma/">Kwan-Liu Ma</a>. I received my Master and Bachelor degrees from <a href="javascript:if(confirm(%27https://www.cmu.edu/ \n\nDo you want to open another page?%27))window.location=%27https://www.cmu.edu/%27" tppabs="https://www.cmu.edu/">Carnegie Mellon University </a>and<a href="javascript:if(confirm(%27https://www.zju.edu.cn/  \n\nDo you want to open another page?%27))window.location=%27https://www.zju.edu.cn/%27" tppabs="https://www.zju.edu.cn/"> Zhejiang University</a>, respectively.
+                      I received my PhD from the School of Computer Science and Engineering at
+                      <a href="http://www.csu.edu.cn/">Central South University</a>.
+                      I was a visiting scholar at
+                      <a href="https://vidi.cs.ucdavis.edu/">Visualization &amp; Interface Design Innovation Lab</a>
+                      at
+                      <a href="https://www.ucdavis.edu/">University of California, Davis</a>,
+                      where I worked with Professor
+                      <a href="https://web.cs.ucdavis.edu/~ma/">Kwan-Liu Ma</a>.
+                      I received my Master and Bachelor degrees from
+                      <a href="https://www.cmu.edu/">Carnegie Mellon University</a>
+                      and
+                      <a href="https://www.zju.edu.cn/">Zhejiang University</a>, respectively.
                     </p>
 
                     <p>
@@ -187,15 +198,20 @@
                 <div class="heading">Students</div>
                 <div class="degreeblock" ng-repeat="degreeblock in personalInfo.students">
                   <span class="degree">{{degreeblock.degree}}</span>
-<div class="student" ng-repeat="student in degreeblock.students">
-  <span class="name">{{student.name}}</span>
-  <span ng-if="student.placement">
-    &nbsp;(<span class="gradyear">{{student.degree}}<span ng-if="student.year"> {{student.year}}</span></span>, now at {{student.placement}})
-  </span>
-  <span ng-if="!student.placement">
-    &nbsp;(<span class="gradyear">{{student.degree}} student</span>)
-  </span>
-</div>
+                  <div class="student" ng-repeat="student in degreeblock.students">
+                    <a ng-if="student.homepage"
+   class="name student-link"
+   ng-href="{{student.homepage}}"
+   target="_blank"
+   rel="noopener noreferrer">{{student.name}}</a>
+<span ng-if="!student.homepage" class="name">{{student.name}}</span>
+                    <span ng-if="student.placement">
+                      &nbsp;(<span class="gradyear">{{student.degree}}<span ng-if="student.year"> {{student.year}}</span></span>, now at {{student.placement}})
+                    </span>
+                    <span ng-if="!student.placement">
+                      &nbsp;(<span class="gradyear">{{student.degree}} student</span>)
+                    </span>
+                  </div>
                 </div>
               </div>
 
