@@ -131,6 +131,20 @@ main .column:nth-child(2) { flex-grow: 2; }
 
 /* ---------- publication / work entries ---------- */
 
+/* the year sits on the third level: below the Publications / Works / News /
+   Students headings, above the entry titles. it shares their primary blue and
+   the entry title's size, staying semi-bold so it never outweighs a title */
+.heading-year {
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 1.5px;
+    line-height: 1.2;
+    color: #013e7d;
+    margin: 1.6rem 0 0.4rem 0;
+    padding-left: 10px;
+    border-left: 2px solid #e6e6e6;
+}
+
 .pub {
     display: flex;
     width: 100%;
@@ -163,6 +177,7 @@ main .column:nth-child(2) { flex-grow: 2; }
 
 .pub-icon {
     display: inline-block;
+    margin-right: 0.4rem;
     color: #e31836;
 }
 
@@ -177,12 +192,30 @@ main .column:nth-child(2) { flex-grow: 2; }
     flex-wrap: wrap;
 }
 
+/* the whole item is the link, so the icon is clickable too */
 .pub-materials .item {
     font-size: 0.9rem;
+    display: inline-block;
+    cursor: pointer;
+}
+
+/* the icon keeps its own glyph width, so the gap to the label stays the
+   same 0.45rem for every icon instead of being padded by a fixed box */
+.pub-materials .item i {
+    margin-right: 0.45rem;
+    font-size: 0.95rem;
+    vertical-align: -0.08em;
 }
 
 .pub-materials .item:not(:last-child) {
     margin-right: 0.5rem;
+}
+
+/* hovering a link lights up both the icon and its label: award red stays
+   reserved for awards, so the material link shifts to a rose hover colour */
+.pub-materials .item:hover,
+.pub-materials .item:hover i {
+    color: #d81b60;
 }
 
 .empty-note {
@@ -269,7 +302,7 @@ main .column:nth-child(2) { flex-grow: 2; }
     }
 
     .heading-year {
-        padding-left: 15px;
+        padding-left: 10px;
     }
 
     .pub {
@@ -284,7 +317,7 @@ main .column:nth-child(2) { flex-grow: 2; }
     }
 
     .pub-detail {
-        width: 100%;
+        width: calc(100% - 20px);
         margin-left: 20px;
     }
 }

@@ -24,7 +24,7 @@ window.onload = ()=>{
             case 'featured':
                 return list.filter(item=>item.featured=='yes');
             case 'awards':
-                return list.filter(item=>item.award!='');
+                return list.filter(item=>item.award);
             case 'journal':
                 return list.filter(item=>(item.type||'').toLowerCase()=='journal');
             case 'conference':
@@ -69,7 +69,7 @@ window.onload = ()=>{
                             ${(cfg.badge!==false && entry.pubsub)?`<div class="badge badge-pill badge-hkust">${entry.pubsub}</div>`:''}
                             <div class="publisher-info"><p>${entry.publisher||''}</p></div>
                         </div>
-                        ${entry.award?`<i class="fas pub-icon fa-${entry.awardicon||'award'}"></i><div class="pub-award">${entry.award}</div>`:''}
+                        ${entry.award?`<i class="fas pub-icon fa-${awardIcon(entry.award)}"></i><div class="pub-award">${entry.award}</div>`:''}
                         <div class='pub-materials'>${renderMaterials(entry.materials||{}, base)}</div>
                     </div>
                 </div>`;
@@ -82,23 +82,30 @@ window.onload = ()=>{
         });
     }
 
+    // a trophy marks a top honour (best paper, winner, champion, top-N),
+    // everything else - honourable mentions, category selections - gets a medal
+    function awardIcon(text){
+        let top = /best\s*paper|winner|champion|grand\s*prize|top\s*\d|first\s+place|最佳|冠军|一等奖|特等奖/i;
+        return top.test(text) ? 'trophy' : 'medal';
+    }
+
     function renderMaterials(materials, base){
         base = base || 'assets/pubs/';
-        let generate = (icon, link, label)=>`<div class='item'>
-            <i class="${icon}"></i>
-            <a href='${link}' target='_blank'>${label}</a>
-        </div>`;
+        // no whitespace between icon and label: the gap comes from CSS alone;
+        // the whole item is the link, so the icon is clickable too
+        let generate = (icon, link, label)=>`<a class='item' href='${link}' target='_blank' rel='noopener'><i class="${icon}"></i>${label}</a>`;
         // bare filenames resolve inside the panel's asset folder, full URLs pass through
         let link = value => /^https?:/.test(value) ? value : `${base}${value}`;
 
+        // icons are all solid (fas) so weight and optical size stay uniform
         let items = [];
-        if(materials.pdf) items.push(generate('far fa-file-alt', link(materials.pdf), 'Paper'));
-        if(materials.poster) items.push(generate('fas fa-image', link(materials.poster), 'Poster'));
-        if(materials.report) items.push(generate('fas fa-bullhorn', link(materials.report), 'Report'));
-        if(materials.video) items.push(generate('fas fa-video', materials.video, 'Video'));
-        if(materials.demo) items.push(generate('fas fa-object-group', materials.demo, 'Demo'));
-        if(materials.explorer) items.push(generate('fas fa-search', materials.explorer, 'Explorer'));
-        if(materials.presentation) items.push(generate('fas fa-tv', materials.presentation, 'Presentation'));
+        if(materials.paper) items.push(generate('fas fa-file-alt', link(materials.paper), 'Paper'));
+        if(materials.poster) items.push(generate('fas fa-file-image', link(materials.poster), 'Poster'));
+        if(materials.news) items.push(generate('fas fa-satellite-dish', link(materials.news), 'News'));
+        if(materials.video) items.push(generate('fas fa-film', materials.video, 'Video'));
+        if(materials.demo) items.push(generate('fas fa-laptop-code', materials.demo, 'Demo'));
+        if(materials.explorer) items.push(generate('fas fa-compass', materials.explorer, 'Explorer'));
+        if(materials.presentation) items.push(generate('fas fa-chalkboard-teacher', materials.presentation, 'Presentation'));
         return items.join('|&nbsp;&nbsp;');
     }
 

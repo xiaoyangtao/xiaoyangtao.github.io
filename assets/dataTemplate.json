@@ -148,14 +148,13 @@ data = {
 			"authors": "Yechun Peng, Xin Chen, Dianheng Jiang, Hanyu Dong, Nan Cao, Yang Shi",
 			"publisher": "ACM SIGGRAPH Asia 2025 Poster",
 			"materials": {
-				"pdf": "2025_siggraphAsia_poetabstract.pdf",
+				"paper": "2025_siggraphAsia_poetabstract.pdf",
 				"poster": "2025_siggraphAsia_poetposter.pdf",
 				"explorer": "https://musicpoetry.github.io/"
 			},
 			"year": 2025,
 			"featured": "no",
 			"award": "2025数据内容年度案例征集网页交互类杰出案例",
-			"awardicon": "",
 			"png": "2025_siggraphAsia_poet.png"
 		},
 		{
@@ -163,13 +162,12 @@ data = {
 			"authors": "Yutong Jiang, Xiaoke Yan, Chuyi Zheng, Yang Shi, Qing Chen, Nan Cao",
 			"publisher": "ACM SIGGRAPH Asia 2025 Poster",
 			"materials": {
-				"pdf": "2025siggraphasia_subway.pdf",
+				"paper": "2025siggraphasia_subway.pdf",
 				"presentation": "https://youtu.be/WKzVXzgUy7k"
 			},
 			"year": 2025,
 			"featured": "no",
-			"award": "IEEE PacificVis Visual Data Storytelling Contest Honorable Mention (PVis2025)",
-			"awardicon": "",
+			"award": "IEEE PacificVis 2025 Visual Data Storytelling Contest Honorable Mention",
 			"png": "2025siggraphasia_subway.png"
 		},
 		{
@@ -177,13 +175,12 @@ data = {
 			"authors": "Guanhong Liu, Yutong Jiang, Xiaoke Yan, Nan Cao, Yang Shi",
 			"publisher": "ACM SIGCHI Extended Abstracts on Human Factors in Computing Systems (CHI2025 EA)",
 			"materials": {
-				"pdf": "2025chi_city.pdf",
+				"paper": "2025chi_city.pdf",
 				"video": "https://youtu.be/hdWGCz5AWJA"
 			},
 			"year": 2025,
 			"featured": "no",
 			"award": "",
-			"awardicon": "",
 			"png": "2025chi_city.png"
 		},
 		{
@@ -196,7 +193,6 @@ data = {
 			"year": 2025,
 			"featured": "no",
 			"award": "",
-			"awardicon": "",
 			"png": "2025chi_sip.png"
 		},
 		{
@@ -204,14 +200,13 @@ data = {
 			"authors": "Yechun Peng, Jingxin Ye, Dianheng Jiang, Qing Chen, Yang Shi, Nan Cao",
 			"publisher": "ACM SIGGRAPH 2024 Poster",
 			"materials": {
-				"pdf": "2024siggraph_poetabstract.pdf",
+				"paper": "2024siggraph_poetabstract.pdf",
 				"poster": "2024siggraph_poetposter.pdf",
 				"explorer": "https://astrologytangpoetry.github.io/"
 			},
 			"year": 2024,
 			"featured": "no",
 			"award": "IEEE PacificVis 2024 Visual Data Storytelling Contest Honorable Mention",
-			"awardicon": "",
 			"png": "2024siggraph_poetimg.png"
 		},
 		{
@@ -219,12 +214,11 @@ data = {
 			"authors": "Jinghao Hei, Yi Ding, Donglai Weizi, Yang Shi, Qing Chen, Nan Cao",
 			"publisher": "2022中国数据内容年度案例征集",
 			"materials": {
-				"report": "https://mp.weixin.qq.com/s/vATs2wYzIw_Fr9H8XYAoCw"
+				"news": "https://mp.weixin.qq.com/s/vATs2wYzIw_Fr9H8XYAoCw"
 			},
 			"year": 2022,
 			"featured": "yes",
 			"award": "2022中国数据内容年度案例征集信息设计类年度案例",
-			"awardicon": "award",
 			"png": "2022data_silk.png"
 		},
 		{
@@ -237,7 +231,6 @@ data = {
 			"year": 2022,
 			"featured": "",
 			"award": "IEEE PacificVis 2022 Visual Data Storytelling Contest Honorable Mention",
-			"awardicon": "award",
 			"png": "2022pvis_liziqi.png"
 		},
 		{
@@ -250,7 +243,6 @@ data = {
 			"year": 2021,
 			"featured": "yes",
 			"award": "IEEE PacificVis 2021 Visual Data Storytelling Contest Winner",
-			"awardicon": "award",
 			"png": "2021pvis_dongpo.jpg"
 		},
 		{
@@ -258,13 +250,12 @@ data = {
 			"authors": "Yang Shi, Cheng Yang",
 			"publisher": "ACM SIGCHI Extended Abstracts on Human Factors in Computing Systems (CHI2013 EA)",
 			"materials": {
-				"pdf": "2013CHI_Shi_Celestia.pdf",
+				"paper": "2013CHI_Shi_Celestia.pdf",
 				"video": "https://youtu.be/DmPzzhnAs8o"
 			},
 			"year": 2013,
 			"featured": "no",
 			"award": "ACM SIGCHI 2013 Student Game Competition Top 3",
-			"awardicon": "award",
 			"png": "2013CHI_Shi_Celestia.png"
 		},
 		{
@@ -278,7 +269,6 @@ data = {
 			"year": 2013,
 			"featured": "no",
 			"award": "",
-			"awardicon": "",
 			"png": "2013SIGGRAPH_Shi_Celestia.png"
 		}
 	],
@@ -288,13 +278,12 @@ data = {
 			"authors": "Yechun Peng, Qiushi He, Yiting Liu, Yang Shi",
 			"publisher": "IEEE Transactions on Visualization and Computer Graphics (IEEE Vis2026)",
 			"materials": {
-				"pdf": "2026VIS_SVISGAME_Peng.pdf",
+				"paper": "2026VIS_SVISGAME_Peng.pdf",
 				"presentation": "https://youtu.be/K6P9qITbDgc"
 			},
 			"year": 2026,
 			"featured": "yes",
 			"award": "",
-			"awardicon": "",
 			"type": "journal",
 			"png": "2026VIS_SVISGAME_Peng.png",
 			"pubsub": "TVCG"
@@ -304,13 +293,12 @@ data = {
 			"authors": "Chuyi Zheng*, Zikai Li*, Zijian Yang, Yang Shi",
 			"publisher": "IEEE Transactions on Visualization and Computer Graphics (IEEE Vis2026)",
 			"materials": {
-				"pdf": "2026VIS_VATI_Zheng.pdf",
+				"paper": "2026VIS_VATI_Zheng.pdf",
 				"presentation": "https://www.youtube.com/watch?v=Jo1dfGv7X6c"
 			},
 			"year": 2026,
 			"featured": "yes",
 			"award": "",
-			"awardicon": "",
 			"type": "journal",
 			"png": "2026VIS_VATI_Zheng.png",
 			"pubsub": "TVCG"
@@ -320,13 +308,12 @@ data = {
 			"authors": "Jiayang Li, Jiarui Jiang, Shuqing Tang, Mutao Yu, Xinyuan Song, Caoyang Xue, Yunsheng Su, Xinyang Tan, Yang Shi",
 			"publisher": "ACM CHI Conference on Human Factors in Computing Systems (SIGCHI2026)",
 			"materials": {
-				"pdf": "2026CHI_ParaScape_Li.pdf",
+				"paper": "2026CHI_ParaScape_Li.pdf",
 				"presentation": "https://youtu.be/OG_Ri6WL6H4?si=vxzNcJ8DBGFg1Vka"
 			},
 			"year": 2026,
 			"featured": "yes",
 			"award": "",
-			"awardicon": "",
 			"type": "conference",
 			"png": "2026CHI_ParaScape_Li.png",
 			"pubsub": "CHI"
@@ -336,14 +323,13 @@ data = {
 			"authors": "Yechun Peng, Runxi Wu, Nan Cao, Yang Shi",
 			"publisher": "ACM CHI Conference on Human Factors in Computing Systems (SIGCHI2026)",
 			"materials": {
-				"pdf": "2026CHI_Pys4Good_Peng.pdf",
+				"paper": "2026CHI_Pys4Good_Peng.pdf",
 				"explorer": "https://phys4good.github.io",
 				"presentation": "https://youtu.be/ZzFUbvIip_Q"
 			},
 			"year": 2026,
 			"featured": "yes",
 			"award": "",
-			"awardicon": "",
 			"type": "conference",
 			"png": "2026CHI_Pys4Good_Peng.png",
 			"pubsub": "CHI"
@@ -353,14 +339,13 @@ data = {
 			"authors": "Zichun Dai*, Yechun Peng*, Nan Cao, Yang Shi",
 			"publisher": "IEEE Transactions on Visualization and Computer Graphics",
 			"materials": {
-				"pdf": "2026TVCG_DesignSpace_Dai.pdf",
+				"paper": "2026TVCG_DesignSpace_Dai.pdf",
 				"explorer": "https://designofdesign.github.io",
 				"presentation": "https://youtu.be/y243YCP2Qts"
 			},
 			"year": 2026,
 			"featured": "yes",
 			"award": "",
-			"awardicon": "",
 			"type": "journal",
 			"png": "2026TVCG_DesignSpace_Dai.png",
 			"pubsub": "TVCG"
@@ -370,13 +355,12 @@ data = {
 			"authors": "Yang Shi, Chuyi Zheng, Zijian Yang, Ke Xu, Nan Cao",
 			"publisher": "In Proceedings of the ACM Conference on Intelligent User Interfaces (IUI2026)",
 			"materials": {
-				"pdf": "2026IUI_Vistoryteller_Shi.pdf",
+				"paper": "2026IUI_Vistoryteller_Shi.pdf",
 				"presentation": "https://youtu.be/CgSkBpOYU2s?si=nBNGAytH3jflozGr"
 			},
 			"year": 2026,
 			"featured": "yes",
 			"award": "",
-			"awardicon": "",
 			"type": "conference",
 			"png": "2026IUI_Vistoryteller_Shi.png",
 			"pubsub": "IUI"
@@ -386,13 +370,12 @@ data = {
 			"authors": "Zikai Li*, Chuyi Zheng*, Ziang Li, Yang Shi",
 			"publisher": "IEEE Transactions on Visualization and Computer Graphics (IEEE Vis2025)",
 			"materials": {
-				"pdf": "2025VIS_PersuasionDataNews_Li.pdf",
+				"paper": "2025VIS_PersuasionDataNews_Li.pdf",
 				"presentation": "https://www.youtube.com/watch?v=yPR6dkQWmZQ"
 			},
 			"year": 2025,
 			"featured": "yes",
 			"award": "",
-			"awardicon": "",
 			"type": "journal",
 			"png": "2025VIS_PersuasionDataNews_Li.png",
 			"pubsub": "TVCG"
@@ -402,13 +385,12 @@ data = {
 			"authors": "Yang Shi, Yechun Peng, Jieying Ding, Xingyu Lan, Nan Cao",
 			"publisher": "In Proceedings of the ACM on Human-Computer Interaction (CSCW2025)",
 			"materials": {
-				"pdf": "2025CSCW_Infocommunication_Shi.pdf",
+				"paper": "2025CSCW_Infocommunication_Shi.pdf",
 				"explorer": "https://idvxlab.com/infocommunication/"
 			},
 			"year": 2025,
 			"featured": "yes",
 			"award": "",
-			"awardicon": "",
 			"type": "conference",
 			"png": "2025CSCW_Infocommunication_Shi.png",
 			"pubsub": "CSCW"
@@ -418,14 +400,13 @@ data = {
 			"authors": "Yang Shi, Yechun Peng, Shengqi Dang, Nanxuan Zhao, Nan Cao",
 			"publisher": "ACM CHI Conference on Human Factors in Computing Systems (SIGCHI2024)",
 			"materials": {
-				"pdf": "2024CHI_PicMe_Shi.pdf",
+				"paper": "2024CHI_PicMe_Shi.pdf",
 				"demo": "https://idvxlab.com/picme",
 				"presentation": "https://www.youtube.com/watch?v=FwMuuc8mU_Q"
 			},
 			"year": 2024,
 			"featured": "yes",
 			"award": "",
-			"awardicon": "",
 			"type": "conference",
 			"png": "2024CHI_PicMe_Shi.png",
 			"pubsub": "CHI"
@@ -435,14 +416,13 @@ data = {
 			"authors": "Yang Shi, Bingchang Chen, Ying Chen, Zhuochen Jin, Ke Xu, Xiaohan Jiao, Tian Gao, Nan Cao",
 			"publisher": "IEEE Transactions on Visualization and Computer Graphics (IEEE Vis2023)",
 			"materials": {
-				"pdf": "2023VIS_Visail_Shi.pdf",
+				"paper": "2023VIS_Visail_Shi.pdf",
 				"demo": "https://idvxlab.com/visail",
 				"presentation": "https://youtu.be/cKyM35miM8c"
 			},
 			"year": 2023,
 			"featured": "yes",
 			"award": "",
-			"awardicon": "",
 			"type": "journal",
 			"png": "2023VIS_Visail_Shi.jpg",
 			"pubsub": "TVCG"
@@ -452,14 +432,13 @@ data = {
 			"authors": "Yang Shi, Tian Gao, Xiaohan Jiao, Nan Cao",
 			"publisher": "In Proceedings of the ACM on Human-Computer Interaction (CSCW2023)",
 			"materials": {
-				"pdf": "2023CSCW_AI4Design_Shi.pdf",
+				"paper": "2023CSCW_AI4Design_Shi.pdf",
 				"explorer": "https://idvxlab.com/ai4design/",
 				"presentation": "https://youtu.be/4SQNcuy6TII?si=fKJLUqQmStg3A2J8"
 			},
 			"year": 2023,
 			"featured": "yes",
 			"award": "",
-			"awardicon": "",
 			"type": "conference",
 			"png": "2023CSCW_AI4Design_Shi.png",
 			"pubsub": "CSCW"
@@ -469,12 +448,11 @@ data = {
 			"authors": "Nanxuan Zhao, Shengqi Dang, Hexun Lin, Yang Shi, Nan Cao",
 			"publisher": "International Conference on Computer Vision (ICCV2023)",
 			"materials": {
-				"pdf": "2023ICCV_ClipFaceShop_Zhao.pdf"
+				"paper": "2023ICCV_ClipFaceShop_Zhao.pdf"
 			},
 			"year": 2023,
 			"featured": "",
 			"award": "",
-			"awardicon": "",
 			"type": "conference",
 			"png": "2023ICCV_ClipFaceShop_Zhao.png",
 			"pubsub": "ICCV"
@@ -484,7 +462,7 @@ data = {
 			"authors": "Yang Shi, Siji Chen, Pei Liu, Jiang Long, Nan Cao",
 			"publisher": "In Proceedings of the ACM on Human-Computer Interaction (CSCW2022)",
 			"materials": {
-				"pdf": "2022CSCW_ColorCook_Shi.pdf",
+				"paper": "2022CSCW_ColorCook_Shi.pdf",
 				"video": "https://youtu.be/YHp4OC35Gmw",
 				"explorer": "https://idvxlab.com/colorcook/",
 				"presentation": "https://www.youtube.com/watch?v=Nm1oCiyz_v0"
@@ -492,7 +470,6 @@ data = {
 			"year": 2022,
 			"featured": "yes",
 			"award": "",
-			"awardicon": "",
 			"type": "conference",
 			"png": "2022CSCW_ColorCook_Shi.png",
 			"pubsub": "CSCW"
@@ -502,14 +479,13 @@ data = {
 			"authors": "Yang Shi, Tian Gao, Xiaohan Jiao, Nan Cao",
 			"publisher": "IEEE Transactions on Visualization and Computer Graphics (IEEE Vis2022)",
 			"materials": {
-				"pdf": "2022VIS_BTFWinteraction_Shi.pdf",
+				"paper": "2022VIS_BTFWinteraction_Shi.pdf",
 				"explorer": "https://idvxlab.com/btfwinteraction/",
 				"presentation": "https://youtu.be/uezLXl3wqb4"
 			},
 			"year": 2022,
 			"featured": "yes",
 			"award": "IEEE Vis 2022 Honorable Mention Award",
-			"awardicon": "trophy",
 			"type": "journal",
 			"png": "2022VIS_BTFWinteraction_Shi.jpg",
 			"pubsub": "TVCG"
@@ -519,7 +495,7 @@ data = {
 			"authors": "Yang Shi, Pei Liu, Siji Chen, Mengdi Sun, Nan Cao",
 			"publisher": "IEEE Transactions on Visualization and Computer Graphics (IEEE Vis2022)",
 			"materials": {
-				"pdf": "2022TVCG_Picto_Shi.pdf",
+				"paper": "2022TVCG_Picto_Shi.pdf",
 				"video": "https://youtu.be/sqEVeWd7oYw",
 				"explorer": "https://idvxlab.com/vistylist/",
 				"presentation": "https://youtu.be/P4Ckm0qIwoc"
@@ -527,7 +503,6 @@ data = {
 			"year": 2022,
 			"featured": "yes",
 			"award": "IEEE Vis 2022 Honorable Mention Award",
-			"awardicon": "trophy",
 			"type": "journal",
 			"png": "2022TVCG_Picto_Shi.png",
 			"pubsub": "TVCG"
@@ -537,7 +512,7 @@ data = {
 			"authors": "Mengdi Sun, Ligan Cai, Weiwei Cui, Yanqiu Wu, Yang Shi, Nan Cao",
 			"publisher": "IEEE Transactions on Visualization and Computer Graphics (IEEE Vis2022)",
 			"materials": {
-				"pdf": "2022TVCG_FactInterpolation_Sun.pdf",
+				"paper": "2022TVCG_FactInterpolation_Sun.pdf",
 				"video": "https://www.youtube.com/watch?v=o-s25jMn43A",
 				"demo": "https://erato.idvxlab.com/",
 				"presentation": "https://www.youtube.com/watch?v=jfMVu4yDNU4"
@@ -554,7 +529,7 @@ data = {
 			"authors": "Yixuan Li, Yusheng Qi, Yang Shi, Qing Chen, Nan Cao, Siming Chen",
 			"publisher": "IEEE Transactions on Visualization and Computer Graphics (IEEE Vis2022)",
 			"materials": {
-				"pdf": "2022TVCG_Diverse_li.pdf"
+				"paper": "2022TVCG_Diverse_li.pdf"
 			},
 			"year": 2022,
 			"featured": "",
@@ -568,7 +543,7 @@ data = {
 			"authors": "Xingyu Lan, Yanqiu Wu, Yang Shi, Qing Chen, Nan Cao",
 			"publisher": "ACM CHI Conference on Human Factors in Computing Systems (SIGCHI2022)",
 			"materials": {
-				"pdf": "2022CHI_Negativity_Lan.pdf",
+				"paper": "2022CHI_Negativity_Lan.pdf",
 				"video": "https://www.youtube.com/watch?v=hHwLUmJkmhU",
 				"explorer": "https://negativity.idvxlab.com/",
 				"presentation": "https://www.youtube.com/watch?v=E6v8UCaLqW8"
@@ -585,7 +560,7 @@ data = {
 			"authors": "Xingyu Lan, Yang Shi, Yanqiu Wu, Xiaohan Jiao, Nan Cao",
 			"publisher": "IEEE Transactions on Visualization and Computer Graphics (IEEE Vis2021)",
 			"materials": {
-				"pdf": "2021VIS_Charts_Lan.pdf",
+				"paper": "2021VIS_Charts_Lan.pdf",
 				"video": "https://vimeo.com/644191526",
 				"explorer": "https://kineticharts.idvxlab.com/",
 				"presentation": "https://vimeo.com/644192276"
@@ -602,7 +577,7 @@ data = {
 			"authors": "Leni Yang, Xian Xu, Xingyu Lan, Ziyan Liu, Shunan Guo, Yang Shi, Huamin Qu, Nan Cao",
 			"publisher": "IEEE Transactions on Visualization and Computer Graphics (IEEE Vis2021)",
 			"materials": {
-				"pdf": "2021VIS_Pyramid_Yang.pdf",
+				"paper": "2021VIS_Pyramid_Yang.pdf",
 				"video": "https://youtu.be/Ore_17Nkr0o",
 				"explorer": "https://pyramidstory.idvxlab.com/",
 				"presentation": "https://youtu.be/mkZDFyOXxa8"
@@ -619,7 +594,7 @@ data = {
 			"authors": "Yang Shi, Xingyu Lan, Jingwen Li, Zhaorui Li, Nan Cao",
 			"publisher": "ACM CHI Conference on Human Factors in Computing Systems (SIGCHI2021)",
 			"materials": {
-				"pdf": "2021CHI_DataVideo_Shi.pdf",
+				"paper": "2021CHI_DataVideo_Shi.pdf",
 				"video": "https://youtu.be/apd2SaNTmbk",
 				"explorer": "https://videoexplorer.idvxlab.com/",
 				"presentation": "https://www.youtube.com/watch?v=scORw5QbMgg"
@@ -636,7 +611,7 @@ data = {
 			"authors": "Yang Shi, Zhaorui Li, Lingfei Xu, Nan Cao",
 			"publisher": "Extended Abstracts of the 2021 CHI Conference on Human Factors in Computing Systems (SIGCHI2021 EA)",
 			"materials": {
-				"pdf": "2021CHI_Illustration_shi.pdf",
+				"paper": "2021CHI_Illustration_shi.pdf",
 				"video": "https://youtu.be/zLe4WzGwytk",
 				"explorer": "https://illustrationexplorer.idvxlab.com/",
 				"presentation": "https://www.youtube.com/watch?v=Nfg41MfMifs"
@@ -653,7 +628,7 @@ data = {
 			"authors": "Shunan Guo, Zhuochen Jin, Fuling Sun, Jingwen Li, Zhaorui Li, Yang Shi, Nan Cao",
 			"publisher": "ACM CHI Conference on Human Factors in Computing Systems (SIGCHI2021)",
 			"materials": {
-				"pdf": "2021CHI_Vinci_Guo.pdf",
+				"paper": "2021CHI_Vinci_Guo.pdf",
 				"video": "https://youtu.be/XNA0diI-LXg",
 				"demo": "https://vinci.idvxlab.com:7000/",
 				"presentation": "https://www.youtube.com/watch?v=KqAHMFHaX-I"
@@ -670,7 +645,7 @@ data = {
 			"authors": "Xingyu Lan, Yang Shi, Yueyao Zhang, Nan Cao",
 			"publisher": "IEEE Transactions on Visualization and Computer Graphics (IEEE PacificVis 2021)",
 			"materials": {
-				"pdf": "2021TVCG_Smile_Lan.pdf",
+				"paper": "2021TVCG_Smile_Lan.pdf",
 				"explorer": "https://affectiveinfographics.idvxlab.com/#",
 				"presentation": "https://www.youtube.com/watch?v=jUFSso9ZjXk"
 			},
@@ -686,13 +661,12 @@ data = {
 			"authors": "Zhuochen Jin, Nan Cao, Yang Shi, Wenchao Wu, Yingcai Wu",
 			"publisher": "Journal of Visualization (ChinaVis2020)",
 			"materials": {
-				"pdf": "2021JOV_Jin_Ecolens.pdf",
+				"paper": "2021JOV_Jin_Ecolens.pdf",
 				"video": "https://youtu.be/qGOZ6Ro_1EI"
 			},
 			"year": 2020,
 			"featured": "",
 			"award": "ChinaVis2020 Best Paper Award",
-			"awardicon": "award",
 			"type": "journal",
 			"png": "2021JOV_Jin_Ecolens.png",
 			"pubsub": "ChinaVis"
@@ -702,7 +676,7 @@ data = {
 			"authors": "Danqing Shi, Xinyue Xu, Fuling Sun, Yang Shi, Nan Cao",
 			"publisher": "IEEE Transactions on Visualization and Computer Graphics (IEEE InfoVis2020)",
 			"materials": {
-				"pdf": "2020TVCG_Shi_Calliope.pdf",
+				"paper": "2020TVCG_Shi_Calliope.pdf",
 				"video": "https://vimeo.com/478731018",
 				"demo": "https://lite.datacalliope.com",
 				"presentation": "https://vimeo.com/478736226"
@@ -719,7 +693,7 @@ data = {
 			"authors": "Yang Shi, Nan Cao, Xiaojuan Ma, Siji Chen, Pei Liu",
 			"publisher": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
 			"materials": {
-				"pdf": "2020CHI_Shi_EmoG.pdf",
+				"paper": "2020CHI_Shi_EmoG.pdf",
 				"video": "https://www.youtube.com/watch?v=Q-QuNTbCQHA",
 				"presentation": "https://www.youtube.com/watch?v=47S6kfbdags"
 			},
@@ -735,7 +709,7 @@ data = {
 			"authors": "Yang Shi, Yuyin Liu, Hanghang Tong, Jingrui He, Gang Yan, Nan Cao",
 			"publisher": "IEEE Transactions on Big Data",
 			"materials": {
-				"pdf": "2020TBD_Shi_Survey.pdf"
+				"paper": "2020TBD_Shi_Survey.pdf"
 			},
 			"year": 2020,
 			"featured": "no",
@@ -749,7 +723,7 @@ data = {
 			"authors": "Hongjin Wu, Danqing Shi, Nan Chen, Yang Shi, Zhuochen Jin, Nan Cao",
 			"publisher": "Journal of Visualization",
 			"materials": {
-				"pdf": "2020JOV_Wu_VisAct.pdf"
+				"paper": "2020JOV_Wu_VisAct.pdf"
 			},
 			"year": 2019,
 			"featured": "no",
@@ -763,7 +737,7 @@ data = {
 			"authors": "Danqing Shi, Yang Shi, Xinyue Xu, Nan Chen, Siwei Fu, Hongjin Wu, Nan Cao",
 			"publisher": "In Symposium on Visualization in Data Science at IEEE VIS",
 			"materials": {
-				"pdf": "2019_VDS_Shi_Task.pdf"
+				"paper": "2019_VDS_Shi_Task.pdf"
 			},
 			"year": 2019,
 			"featured": "no",
@@ -777,7 +751,7 @@ data = {
 			"authors": "Nan Cao, Xin Yan, Yang Shi, Chaoran Chen",
 			"publisher": "The Thirty-Third AAAI Conference on Artificial Intelligence",
 			"materials": {
-				"pdf": "2018AAAI_Cao_AISketcher.pdf"
+				"paper": "2018AAAI_Cao_AISketcher.pdf"
 			},
 			"year": 2019,
 			"featured": "no",
@@ -791,7 +765,7 @@ data = {
 			"authors": "Yang Shi, Maoran Xu, Rongwen Zhao, Hao Fu, Tongshuang Wu, Nan Cao",
 			"publisher": "IEEE Transactions on Human-Machine Systems",
 			"materials": {
-				"pdf": "2019HMS_Shi_iDetector.pdf"
+				"paper": "2019HMS_Shi_iDetector.pdf"
 			},
 			"year": 2019,
 			"featured": "yes",
@@ -805,7 +779,7 @@ data = {
 			"authors": "Yang Shi, Ying Zhao, Fangfang Zhou, Guojun Wang, Ronghua Shi, Yaoxue Zhang",
 			"publisher": "IEEE Computer Graphics and Applications",
 			"materials": {
-				"pdf": "2018CGA_Shi_IDSPlanet.pdf"
+				"paper": "2018CGA_Shi_IDSPlanet.pdf"
 			},
 			"year": 2018,
 			"featured": "no",
@@ -819,7 +793,7 @@ data = {
 			"authors": "Yang Shi, Xin Yan, Xiaojuan Ma, Yongqi Lou, Nan Cao",
 			"publisher": "ACM SIGCHI Extended Abstracts on Human Factors in Computing Systems 2018",
 			"materials": {
-				"pdf": "2018CHI_Shi_Design.pdf",
+				"paper": "2018CHI_Shi_Design.pdf",
 				"video": "https://www.youtube.com/watch?v=_66ZMXOzlOg"
 			},
 			"year": 2018,
@@ -834,13 +808,12 @@ data = {
 			"authors": "Yang Shi, Chris Bryan, Sridatt Bhamidipati, Ying Zhao, Yaoxue Zhang, Kwan-Liu Ma",
 			"publisher": "IEEE Transactions on Visualization and Computer Graphics (IEEE PacificVis 2018)",
 			"materials": {
-				"pdf": "2018TVCG_Shi_MeetingVis.pdf",
+				"paper": "2018TVCG_Shi_MeetingVis.pdf",
 				"video": "https://www.youtube.com/watch?v=XngXXTv6zNo"
 			},
 			"year": 2018,
 			"featured": "yes",
 			"award": "IEEE PacificVis 2018 Honorable Mention Award",
-			"awardicon": "trophy",
 			"type": "journal",
 			"png": "2018TVCG_Shi_MeetingVis.png",
 			"pubsub": "TVCG"
@@ -850,7 +823,7 @@ data = {
 			"authors": "Yang Shi, Yang Wang, Ye Qi, John Chen, Xiaoyao Xu, Kwan-Liu Ma",
 			"publisher": "ACM Computer-Supported Cooperative Work and Social Computing 2017",
 			"materials": {
-				"pdf": "2017CSCW_Shi_IdeaWall.pdf"
+				"paper": "2017CSCW_Shi_IdeaWall.pdf"
 			},
 			"year": 2017,
 			"featured": "yes",
@@ -864,7 +837,7 @@ data = {
 			"authors": "Fangfang Zhou, Juncai Li, Wei Huang, Ying Zhao, Xiaoru Yuan, Xing Liang, Yang Shi",
 			"publisher": "IEEE Pacific Visualization 2016",
 			"materials": {
-				"pdf": "2016PacificVis_Zhou_Dimension.pdf"
+				"paper": "2016PacificVis_Zhou_Dimension.pdf"
 			},
 			"year": 2016,
 			"featured": "no",
@@ -878,7 +851,7 @@ data = {
 			"authors": "Fangfang Zhou, Wei Huang, Ying Zhao, Yang Shi, Xing Liang, Xiaoping Fan",
 			"publisher": "IEEE Computer Graphics and Applications",
 			"materials": {
-				"pdf": "2015CGA_Zhou_EnTVis.pdf"
+				"paper": "2015CGA_Zhou_EnTVis.pdf"
 			},
 			"year": 2015,
 			"featured": "no",
