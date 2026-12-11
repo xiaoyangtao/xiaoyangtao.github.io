@@ -1,21 +1,13 @@
 <!doctype html>
 <html class="no-js" lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-  <!-- Global Site Tag (gtag.js) - Google Analytics -->
-  <script async src="../www.googletagmanager.com/gtag/js-id=UA-48626801-1.js" tppabs="https://www.googletagmanager.com/gtag/js?id=UA-48626801-1"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'UA-48626801-1');
-  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Yang Shi</title>
-    <meta name="description" content="Yang Shi is an Associate Professor at the College of Design and Innovation, Tongji University. His research focuses on human-computer interaction and data visualization for creativity augmentation.">
+  <meta name="description" content="Yang Shi is an Associate Professor at the College of Design and Innovation, Tongji University. His research focuses on human-computer interaction and data visualization for creativity augmentation.">
 
   <script type="application/ld+json">
-  
+  {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     "mainEntity": {
@@ -28,221 +20,162 @@
       "sameAs": [
         "https://orcid.org/0000-0002-1065-4038",
         "https://scholar.google.com/citations?user=PjSFGZwAAAAJ",
-        "https://dblp.org/pid/15/5233-7.html"      ]
+        "https://dblp.org/pid/15/5233-7.html"
+      ]
     }
   }
   </script>
 
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- analytics: the old UA-48626801-1 property stopped collecting data in 2023.
+       Drop a GA4 gtag.js snippet here (G-XXXXXXXXXX) when a new property is ready. -->
 
-  <link rel="stylesheet" href="fontawesome-free-5.15.3-web/css/all.css" rel="stylesheet"> 
-  <!-- <link rel="stylesheet" href="font-awesome-4.7.0/css/font-awesome.css"> -->
-  <!-- <link rel="stylesheet" href="fontawesome-free-5.11.2-web/css/fontawesome.css"> -->
-  <!-- <link rel="stylesheet" href="http://fontawesome.io/assets/font-awesome/css/font-awesome.css"> -->
-  
+  <!-- styles -->
+  <link rel="stylesheet" href="fontawesome-free-5.15.3-web/css/all.css">
+  <link rel="stylesheet" href="stylesheets/app.css">
+  <link rel="stylesheet" href="stylesheets/homepage.css">
+  <link rel="stylesheet" href="stylesheets/index.css">
 
+  <!-- data -->
   <script src="assets/dataTemplate.json"></script>
 
-  <!-- <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.2.5/angular.min.js" tppabs="https://ajax.googleapis.com/ajax/libs/angularjs/1.2.5/angular.min.js"></script> -->
-  <script src="https://apps.bdimg.com/libs/angular.js/1.4.6/angular.min.js" tppabs="https://apps.bdimg.com/libs/angular.js/1.4.6/angular.min.js"></script>
-  
-  <script src="js/homepage.js" tppabs="http://ranjithakumar.net/js/homepage.js"></script>
-  <script src="js/angularTemplate.js" tppabs="http://ranjithakumar.net/js/angularTemplate.js"></script>
-  
+  <!-- scripts -->
+  <script src="https://apps.bdimg.com/libs/angular.js/1.4.6/angular.min.js"></script>
+  <script src="js/angularTemplate.js"></script>
+  <script src="js/homepage.js"></script>
+</head>
+<body ng-app="angularTemplate">
+  <div ng-controller="AngularTemplateCtrl">
 
-  <!-- <link rel="stylesheet" href="../maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" tppabs="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css"> -->
-    <!-- <link rel="stylesheet" href="stylesheets/font-awesome.css"/>
-    <link rel="stylesheet" href="stylesheets/font-awesome.min.css"/> -->
-    
-    <link rel="stylesheet" href="stylesheets/app.css" tppabs="http://ranjithakumar.net/stylesheets/app.css" />
-    <link rel="stylesheet" href="stylesheets/homepage.css" tppabs="http://ranjithakumar.net/stylesheets/homepage.css" />
-    <link rel="stylesheet" href="stylesheets/index.css" tppabs="http://ranjithakumar.net/stylesheets/index.css" />
+    <!-- header -->
+    <div class="gradient">
+      <div class="row course_header">
+        <div class="small-12 columns">
+          <div class="course_title">Yang Shi</div>
+          <div class="course_schedule">
+            <div>
+              &nbsp;&nbsp;&nbsp;yangshi.idvx(at)tongji.edu.cn&nbsp;&nbsp;&nbsp;
+              <br class="mobile-only"><a href="https://scholar.google.com/citations?hl=zh-CN&user=PjSFGZwAAAAJ" target="_blank" rel="noopener"><span class="geoglescholar">Google Scholar</span></a>&nbsp;&nbsp;&nbsp;
+              <br class="mobile-only"><a href="https://dblp.org/pid/15/5233-7.html" target="_blank" rel="noopener"><span class="dblp">dblp</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
-    
-
-  </head>
-  <body ng-app="angularTemplate">
-    <div ng-controller="AngularTemplateCtrl">
-
-      <div class="gradient">
-        <div class="row course_header">
-          <div class="small-12 columns">
-            <div class="course_title">Yang Shi</div>
-            <div class="course_schedule">
-              <div class="">&nbsp;&nbsp;&nbsp;yangshi.idvx(at)tongji.edu.cn&nbsp;&nbsp;&nbsp;
-<!--               	<br class="mobile-only"><a href="javascript:if(confirm(%27resources/yangshi-cv.pdf  \n\nThis file was not retrieved by Teleport Ultra, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?%27))window.location=%27resources/yangshi-cv.pdf%27" tppabs="resources/yangshi-cv.pdf"><span class="cv section">Curriculum Vitae</span></a>&nbsp;&nbsp;&nbsp; -->
-<br class="mobile-only"><a href="javascript:if(confirm(%27https://scholar.google.com/citations?hl=zh-CN&user=PjSFGZwAAAAJ  \n\nDo you want to open another page?%27))window.location=%27https://scholar.google.com/citations?hl=zh-CN&user=PjSFGZwAAAAJ%27" tppabs="https://scholar.google.com.hk/citations?hl=zh-CN&user=PjSFGZwAAAAJ"><span class="geoglescholar">Google Scholar</span></a>&nbsp;&nbsp;&nbsp;
-<br class="mobile-only"><a href="javascript:if(confirm(%27https://dblp.org/pid/15/5233-7.html  \n\nDo you want to open another page?%27))window.location=%27https://dblp.org/pid/15/5233-7.html%27" tppabs="https://dblp.org/pid/15/5233-7.html"><span class="dblp">dblp</span></a>
-</div>
-</div>
-</div>
-</div>
-</div>
-
-<div class="row">
-  <div class="small-12 columns">
-
+    <!-- main -->
     <div class="row">
-      <div class="main medium-9 columns">
-
+      <div class="small-12 columns">
         <div class="row">
-          <div class="small-12 columns">
 
-            <div class="profile">
-              <div class="row">
-                <div class="small-8 medium-4 small-centered medium-uncentered columns">
-                  <div class="headshot section">
-                    <img src="resources/headshot.png" tppabs="http://ranjithakumar.net/resources/headshot.png">
+          <div class="main medium-9 columns">
+            <div class="row">
+              <div class="small-12 columns">
+
+                <!-- profile -->
+                <div class="profile">
+                  <div class="row">
+                    <div class="small-8 medium-4 small-centered medium-uncentered columns">
+                      <div class="headshot section">
+                        <img src="resources/headshot.png" alt="Yang Shi">
+                      </div>
+                    </div>
+
+                    <div class="medium-8 columns">
+                      <div class="section bio">
+                        <p>
+                          I am an Associate Professor at <a href="https://tjdi.tongji.edu.cn/">the College of Design and Innovation</a>, Tongji University, Shanghai, China. My research interest is data-driven, human-computer interaction approaches to augmenting creativity.
+                        </p>
+
+                        <p>
+                          I received my PhD from the School of Computer Science and Engineering at
+                          <a href="http://www.csu.edu.cn/">Central South University</a>.
+                          I was a visiting scholar at
+                          <a href="https://vidi.cs.ucdavis.edu/">Visualization &amp; Interface Design Innovation Lab</a>
+                          at
+                          <a href="https://www.ucdavis.edu/">University of California, Davis</a>,
+                          where I worked with Professor
+                          <a href="https://web.cs.ucdavis.edu/~ma/">Kwan-Liu Ma</a>.
+                          I received my Master and Bachelor degrees from
+                          <a href="https://www.cmu.edu/">Carnegie Mellon University</a>
+                          and
+                          <a href="https://www.zju.edu.cn/">Zhejiang University</a>, respectively.
+                        </p>
+
+                        <p>
+                          I am currently seeking highly-motivated and hard-working Ph.D students who major in computer science, data science, data journalism, design, or psychology to work with me on exciting HCI and VIS research projects. If you are interested, please contact me through email and send me your CV and portfolio.
+                        </p>
+                      </div>
+                    </div>
                   </div>
                 </div>
 
-
-                <div class="medium-8 columns">
-                  <div class="section bio">
-                    <p>
-                      I am an Associate Professor at <a href="https://tjdi.tongji.edu.cn/">the College of Design and Innovation</a>, Tongji University, Shanghai, China. My research interest is data-driven, human-computer interaction approaches to augmenting creativity.
-                    </p>
-
-                    <p>
-                      I received my PhD from the School of Computer Science and Engineering at
-                      <a href="http://www.csu.edu.cn/">Central South University</a>.
-                      I was a visiting scholar at
-                      <a href="https://vidi.cs.ucdavis.edu/">Visualization &amp; Interface Design Innovation Lab</a>
-                      at
-                      <a href="https://www.ucdavis.edu/">University of California, Davis</a>,
-                      where I worked with Professor
-                      <a href="https://web.cs.ucdavis.edu/~ma/">Kwan-Liu Ma</a>.
-                      I received my Master and Bachelor degrees from
-                      <a href="https://www.cmu.edu/">Carnegie Mellon University</a>
-                      and
-                      <a href="https://www.zju.edu.cn/">Zhejiang University</a>, respectively.
-                    </p>
-
-                    <p>
-                      I am currently seeking highly-motivated and hard-working Ph.D students who major in computer science, data science, data journalism, design, or psychology to work with me on exciting HCI and VIS research projects. If you are interested, please contact me through email and send me your CV and portfolio. 
-                    </p>
-
-                    
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-                 <!--  <div class="row">
-                    <div class="small-6 medium-3 medium-offset-2 columns">
-                      <div class="office section">
-                          <img src="resources/office.jpg">
-                      </div>
+                <!-- publications / works -->
+                <div style="margin-top: 4px;">
+                  <section>
+                    <div class="tabs" role="tablist" aria-label="Research output">
+                      <div class="tab active" role="tab" tabindex="0" aria-selected="true" aria-controls="panel-pubs" data-tab="pubs">Publications</div>
+                      <div class="tab" role="tab" tabindex="0" aria-selected="false" aria-controls="panel-works" data-tab="works">Works</div>
                     </div>
-                    <div class="small-6 medium-7 columns">
-                        <div class="contact section">
-                          <div class="section">ranjitha@illinois.edu</div>
-                          <a href="http://www.ranjithakumar.net/resources/kumar-cv.pdf"><div class="cv section">Curriculum Vitae</div></a>
-                          <div class="oh section">
-                            <div class="heading">OFFICE HOURS</div>
-                            <div>Tuesdays 2-3pm</div>
-                            <a href="http://cs.illinois.edu/about-us/directions-siebel-center"><div>Siebel Center 3116</div></a>
-                          </div>
-                        </div>
-                    </div>
-                  </div> -->
-                  <div  style="margin-top: 4px;">
-                    <section>
-                      <div class="heading">Publications</div>
+
+                    <div class="tab-panel" id="panel-pubs" role="tabpanel">
                       <div class="filter">
-                        <div class="chip selected" data-cond ="pub-all">&nbsp;&nbsp;All&nbsp;&nbsp;</div>
+                        <div class="chip selected" data-cond="pub-all">&nbsp;&nbsp;All&nbsp;&nbsp;</div>
                         <div class="chip" data-cond="pub-featured">Featured</div>
                         <div class="chip" data-cond="pub-awards">Awards</div>
                         <div class="chip" data-cond="pub-journal">Journal</div>
                         <div class="chip" data-cond="pub-conference">Conference</div>
-                          <!-- <div class="switch-container">
-                            <label class="switch">
-                              <input id="by-time" class="checkbox" type="checkbox" checked="" name="byTime">
-                              <span class="slider"></span>
-                            </label>
-                            <span class="label">By Time</span>
-                    
-                          </div> -->
-                        </div>
-                        <div id="pubs">
-
-                        </div>
-                      </section>
-                    </div>
-
-         <!--          <div class="row">
-                    <div class="small-12 columns">
-                      <div class="section">
-                        <div class="heading">SELECTED PUBLICATIONS</div>
-                        <div class="publication" ng-repeat="publication in personalInfo.publications">
-                          <div class="row">
-                            <div class="small-5 medium-3 columns">
-                              <img ng-src="{{publication.thumbnail}}" tppabs="http://ranjithakumar.net/{{publication.thumbnail}}">
-                            </div>
-                            <div class="small-7 medium-9 columns">
-                              <div class="title">
-                                <a href="javascript:if(confirm(%27http://ranjithakumar.net/{{publication.link}}  \n\nThis file was not retrieved by Teleport Ultra, because the server reports that access to this file is forbidden.  \n\nDo you want to open it from the server?%27))window.location=%27http://ranjithakumar.net/{{publication.link}}%27" tppabs="http://ranjithakumar.net/{{publication.link}}">{{publication.title}}</a>
-                              </div>
-                              <div class="authors">{{publication.authors}}</div>
-                              <div>
-                                <span class="publisher">{{publication.publisher}}</span>
-                              </div>
-                              <div class="details">
-                                <span class="detail_item" ng-repeat="detail in publication.details">{{detail.type}}|</span>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
                       </div>
+                      <div id="pubs"></div>
                     </div>
-                  </div> -->
 
+                    <div class="tab-panel hidden" id="panel-works" role="tabpanel">
+                      <div class="filter">
+                        <div class="chip selected" data-cond="work-all">&nbsp;&nbsp;All&nbsp;&nbsp;</div>
+                        <div class="chip" data-cond="work-featured">Featured</div>
+                        <div class="chip" data-cond="work-awards">Awards</div>
+                      </div>
+                      <div id="works"></div>
+                    </div>
+                  </section>
                 </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- sidebar -->
+          <div class="sidebar medium-3 columns">
+
+            <div class="section">
+              <div class="heading">News</div>
+              <div class="news_item" ng-repeat="news_item in personalInfo.news">
+                <p>{{news_item.text}}</p>
               </div>
             </div>
 
-            <div class="sidebar medium-3 columns">
-
-              <div class="section">
-                <div class="heading">News</div>
-                <div class="news_item" ng-repeat="news_item in personalInfo.news">
-                  <p>{{news_item.text}}</p>
+            <div class="section">
+              <div class="heading">Students</div>
+              <div class="degreeblock" ng-repeat="degreeblock in personalInfo.students">
+                <span class="degree">{{degreeblock.degree}}</span>
+                <div class="student" ng-repeat="student in degreeblock.students">
+                  <a ng-if="student.homepage" class="name student-link" ng-href="{{student.homepage}}" target="_blank" rel="noopener noreferrer">{{student.name}}</a>
+                  <span ng-if="!student.homepage" class="name">{{student.name}}</span>
+                  <span ng-if="student.placement">
+                    &nbsp;(<span class="gradyear">{{student.degree}}<span ng-if="student.year"> {{student.year}}</span></span>, now at {{student.placement}})
+                  </span>
+                  <span ng-if="!student.placement">
+                    &nbsp;(<span class="gradyear">{{student.degree}} student</span>)
+                  </span>
                 </div>
               </div>
-
-              
-
-              <div class="section">
-                <div class="heading">Students</div>
-                <div class="degreeblock" ng-repeat="degreeblock in personalInfo.students">
-                  <span class="degree">{{degreeblock.degree}}</span>
-                  <div class="student" ng-repeat="student in degreeblock.students">
-                    <a ng-if="student.homepage"
-   class="name student-link"
-   ng-href="{{student.homepage}}"
-   target="_blank"
-   rel="noopener noreferrer">{{student.name}}</a>
-<span ng-if="!student.homepage" class="name">{{student.name}}</span>
-                    <span ng-if="student.placement">
-                      &nbsp;(<span class="gradyear">{{student.degree}}<span ng-if="student.year"> {{student.year}}</span></span>, now at {{student.placement}})
-                    </span>
-                    <span ng-if="!student.placement">
-                      &nbsp;(<span class="gradyear">{{student.degree}} student</span>)
-                    </span>
-                  </div>
-                </div>
-              </div>
-
-
             </div>
 
           </div>
+
         </div>
       </div>
-
-
     </div>
-  </body>
-  </html>
+
+  </div>
+</body>
+</html>

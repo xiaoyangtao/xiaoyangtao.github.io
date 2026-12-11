@@ -1,167 +1,127 @@
 window.onload = ()=>{
-    let allPubs = data.publications;
-    let filter = document.querySelector('.selected');
-    // let filter = document.getElementsByClassName('selected');
+    let allPubs = data.publications || [];
+    let allWorks = data.works || [];
 
-    // let dataCond = filter.getAttribute('data-cond');
-    let dataCond = filter.dataset.cond;
-    renderPubs(allPubs, dataCond);
-    function renderPubs(pubs,cond){
-        let filtered;
-        switch(cond){
-            case 'pub-all': 
-            filtered = pubs;
-            break;
-            case 'pub-featured':
-            filtered = pubs.filter(item=>item.featured=='yes');
-            break;
-            case 'pub-awards':
-            filtered = pubs.filter(item=>item.award!='');
-            break;
-            case 'pub-journal':
-            filtered = pubs.filter(item=>item.type.toLowerCase()=='journal');
-            break;
-            case 'pub-conference':
-            filtered = pubs.filter(item=>item.type.toLowerCase()=='conference');
-            break;
+    // Each panel owns its own filter bar; the filter rules are shared.
+    //   base  - asset folder for thumbnails, PDFs and posters
+    //   badge - false hides the venue abbreviation (e.g. "CHI EA")
+    let panels = [
+        {panel: document.getElementById('panel-pubs'), list: allPubs, out: document.getElementById('pubs'), base: 'assets/pubs/', badge: true},
+        {panel: document.getElementById('panel-works'), list: allWorks, out: document.getElementById('works'), base: 'assets/works/', badge: false}
+    ];
+
+    panels.forEach(cfg=>{
+        if(!cfg.panel || !cfg.out) return;
+        let selected = cfg.panel.querySelector('.chip.selected');
+        renderList(filterList(cfg.list, selected ? selected.dataset.cond : ''), cfg.out, cfg);
+        setupFilter(cfg);
+    });
+
+    // chip conditions share a suffix: pub-featured and work-featured behave alike
+    function filterList(list, cond){
+        let kind = (cond||'').split('-').pop();
+        switch(kind){
+            case 'featured':
+                return list.filter(item=>item.featured=='yes');
+            case 'awards':
+                return list.filter(item=>item.award!='');
+            case 'journal':
+                return list.filter(item=>(item.type||'').toLowerCase()=='journal');
+            case 'conference':
+                return list.filter(item=>(item.type||'').toLowerCase()=='conference');
             default:
-            filtered = pubs;
+                return list;
         }
-        // filter by type
-        // let byType = document.querySelector('#by-time');
-        // console.log('render', filtered, cond);
-        // if (byType.checked){
-        //     filtered = d3.nest()
-        //     .key(item=>item.year)
-        //     .sortValues((a,b)=>b.title.localeCompare(a.title))
-        //     .entries(filtered);
-        //     filtered.sort((a,b)=>b.key-a.key)
-        // }else{
-        //     filtered = d3.nest()
-        //     .key(item=>item.type)
-        //     .sortValues((a,b)=>parseInt(b.year)-parseInt(a.year))
-        //     .entries(filtered);
-        // }
+    }
 
-        // let container = document.querySelector('.pubs');
-        let container = document.getElementById('pubs');
-        container.innerHTML='';
+    function setupFilter(cfg){
+        let chips = cfg.panel.querySelectorAll('.filter .chip');
+        chips.forEach(chip=>chip.addEventListener('click', function(){
+            if(this.classList.contains('selected')) return;
+            let current = cfg.panel.querySelector('.chip.selected');
+            if(current) current.classList.remove('selected');
+            this.classList.add('selected');
+            renderList(filterList(cfg.list, this.dataset.cond), cfg.out, cfg);
+        }));
+    }
 
-        var last_year=0;
+    // shared renderer: Publications and Works use the same entry schema
+    function renderList(list, container, cfg){
+        cfg = cfg || {};
+        let base = cfg.base || 'assets/pubs/';
+        if(!container) return;
 
-        filtered.forEach((d,i) =>{
-            // console.log('item',group);
-            //website,slides,video,code,data,software,supplemental,media,abstract
-        
-            // let html = group.values.reduce((html, d)=>{
-                // let path = `assets/files/publications/${d.type.toLowerCase()}/${d.title.replace(/\s/g, '-').replace(/:/g, '').toLowerCase()}`;
-                // let path = `assets/pubs/${d.folder}`;
-                let html = `<div class='pub'>
-                    <div class='pub-teaser'
-                        style='background-image:url(assets/pubs/${d.png});'>
-                    </div>
+        if(!list.length){
+            container.innerHTML = `<div class='empty-note'>Nothing in this category yet.</div>`;
+            return;
+        }
+
+        container.innerHTML = '';
+        let lastYear = null;
+
+        list.forEach(entry=>{
+            let html = `<div class='pub'>
+                    <div class='pub-teaser' style='background-image:url(${base}${entry.png});'></div>
                     <div class='pub-detail'>
-                        <div class='pub-title'><strong>${d.title}</strong></div>
-                        <div class='pub-authors'>${d.authors.replace('Yang Shi', '<strong>Yang Shi</strong>')}</div>
+                        <div class='pub-title'><strong>${entry.title}</strong></div>
+                        <div class='pub-authors'>${(entry.authors||'').replace('Yang Shi', '<strong>Yang Shi</strong>')}</div>
                         <div class='pub-publisher'>
-                        <div class="badge badge-pill badge-hkust">${d.pubsub}</div>
-                        <div class="publisher-info"><p>${d.publisher}</p></div>
+                            ${(cfg.badge!==false && entry.pubsub)?`<div class="badge badge-pill badge-hkust">${entry.pubsub}</div>`:''}
+                            <div class="publisher-info"><p>${entry.publisher||''}</p></div>
                         </div>
-                        <i class="fas pub-icon fa-${d.awardicon}"></i>
-                        <div class="pub-award" style="line-height:2">${d.award}</div>
-                        <div class='pub-materials'>
-                        ${renderPubMaterials(d.materials)}
-                        </div>
-
+                        ${entry.award?`<i class="fas pub-icon fa-${entry.awardicon||'award'}"></i><div class="pub-award">${entry.award}</div>`:''}
+                        <div class='pub-materials'>${renderMaterials(entry.materials||{}, base)}</div>
                     </div>
-                </div>
-                `;
-            // }, '');
+                </div>`;
+
             let elem = document.createElement('div');
-            if(d.year!=last_year){
-                elem.innerHTML = `<div class='heading-year'>${d.year}</div>` + html;
-            }
-            else{
-                elem.innerHTML = html;
-            }
-            last_year = d.year;
+            elem.innerHTML = (entry.year!=lastYear ? `<div class='heading-year'>${entry.year}</div>` : '') + html;
+            lastYear = entry.year;
             elem.classList.add('pub-group');
             container.appendChild(elem);
         });
+    }
 
-    function renderPubMaterials(d){
-        // let path = `/files/publications/${group.key.toLowerCase()}/${d.title.replace(/\s/g, '-').replace(/:/g, '').toLowerCase()}`;
+    function renderMaterials(materials, base){
+        base = base || 'assets/pubs/';
         let generate = (icon, link, label)=>`<div class='item'>
             <i class="${icon}"></i>
             <a href='${link}' target='_blank'>${label}</a>
-        </div>`
-        let html = generate('far fa-file-alt', `assets/pubs/${d.pdf}`, 'Paper');
-        // if (d.website!=''){
-        //     html+= generate('fas fa-globe', d.website, 'WEBSITE');
-        // }
-        // if (d.supplement=='yes'){
-        //     html+= generate('far fa-file-alt', `${path}/supplement.pdf`, 'SUPPLEMENT');
-        // } else if (d.supplement=='zip'){
-        //     html+= generate('far fa-file-alt', `${path}/supplement.zip`, 'SUPPLEMENT');
-        // }
-        // if (d.slides=='yes'){
-        //     html+= generate('fas fa-chalkboard-teacher', `${path}/slides.pdf`, 'SLIDES');
-        // }else if (d.slides.startsWith('http')){
-        //     html+= generate('far fa-file-alt', d.slides, 'SLIDES');
-        // }
-        // if (d.data!=''){
-        //     html+= generate('fas fa-database', d.data, 'DATA');
-        // }
+        </div>`;
+        // bare filenames resolve inside the panel's asset folder, full URLs pass through
+        let link = value => /^https?:/.test(value) ? value : `${base}${value}`;
 
-        // if (d.code!=''){
-        //     html+= generate('fas fa-code', d.code, 'CODE');
-        // }
-        if (d.video!=undefined){
-            // html+= generate('fas fa-video', d.video.startsWith('http')?d.video:`${path}/video.mp4`, 'VIDEO');
-            html += "|&nbsp;&nbsp;"
-            // html += generate('fas fa-video', `assets/pubs/${d.video}`, 'Video');
-            html += generate('fas fa-video', `${d.video}`, 'Video');
-        }
-
-        if (d.demo!=undefined){
-            // html+= generate('fas fa-video', d.video.startsWith('http')?d.video:`${path}/video.mp4`, 'VIDEO');
-            html += "|&nbsp;&nbsp;"
-            // html += generate('fas fa-video', `assets/pubs/${d.video}`, 'Video');
-            html += generate('fas fa-object-group', `${d.demo}`, 'Demo');
-        }
-
-        if (d.explorer!=undefined){
-            // html+= generate('fas fa-video', d.video.startsWith('http')?d.video:`${path}/video.mp4`, 'VIDEO');
-            html += "|&nbsp;&nbsp;"
-            // html += generate('fas fa-video', `assets/pubs/${d.video}`, 'Video');
-            html += generate('fas fa-search', `${d.explorer}`, 'Explorer');
-        }
-
-        if (d.presentation!=undefined){
-            // html+= generate('fas fa-video', d.video.startsWith('http')?d.video:`${path}/video.mp4`, 'VIDEO');
-            html += "|&nbsp;&nbsp;"
-            // html += generate('fas fa-video', `assets/pubs/${d.video}`, 'Video');
-            html += generate('fas fa-tv', `${d.presentation}`, 'Presentation');
-        }
-        // if (d.software!=''){
-        //     html+= generate('fas fa-desktop', d.software, 'SOFTWARE');
-        // }
-
-        return html;
-        // slides, video, code, data, software, supplemental, abstract
-
-        }
-
-        let conds = document.querySelectorAll('.filter .chip');
-
-        conds.forEach(cond=>cond.addEventListener('click', function(event){
-        if (this.classList.contains('selected')==false){
-            let selected = document.querySelector('.chip.selected');
-            selected.classList.remove('selected');
-            this.classList.add('selected');   
-            dataCond = this.dataset.cond;
-            renderPubs(allPubs, dataCond);
-        }
-    }));
+        let items = [];
+        if(materials.pdf) items.push(generate('far fa-file-alt', link(materials.pdf), 'Paper'));
+        if(materials.poster) items.push(generate('fas fa-image', link(materials.poster), 'Poster'));
+        if(materials.report) items.push(generate('fas fa-bullhorn', link(materials.report), 'Report'));
+        if(materials.video) items.push(generate('fas fa-video', materials.video, 'Video'));
+        if(materials.demo) items.push(generate('fas fa-object-group', materials.demo, 'Demo'));
+        if(materials.explorer) items.push(generate('fas fa-search', materials.explorer, 'Explorer'));
+        if(materials.presentation) items.push(generate('fas fa-tv', materials.presentation, 'Presentation'));
+        return items.join('|&nbsp;&nbsp;');
     }
+
+    // tab switching between Publications and Works
+    let tabs = document.querySelectorAll('.tabs .tab');
+    tabs.forEach(tab=>{
+        let activate = ()=>{
+            tabs.forEach(t=>{
+                t.classList.remove('active');
+                t.setAttribute('aria-selected','false');
+            });
+            tab.classList.add('active');
+            tab.setAttribute('aria-selected','true');
+            document.querySelectorAll('.tab-panel').forEach(p=>p.classList.add('hidden'));
+            let panel = document.getElementById('panel-'+tab.dataset.tab);
+            if(panel) panel.classList.remove('hidden');
+        };
+        tab.addEventListener('click', activate);
+        tab.addEventListener('keydown', e=>{
+            if(e.key==='Enter' || e.key===' '){
+                e.preventDefault();
+                activate();
+            }
+        });
+    });
 }
