@@ -67,7 +67,7 @@ dataWorks = [
 		},
 		{
 			"title": "胡天汉月·古道千家：丝绸之路传统民居的生态智慧",
-			"authors": "Jinghao Hei, Yi Ding, Donglai Weizi, Yang Shi, Qing Chen, Nan Cao",
+			"authors": "Jinghao Hei, Yi Ding, Donglai Weizi, Simin Tao, Yang Shi, Qing Chen, Nan Cao",
 			"publisher": "2022中国数据内容年度案例征集",
 			"materials": {
 				"news": "https://mp.weixin.qq.com/s/vATs2wYzIw_Fr9H8XYAoCw"
