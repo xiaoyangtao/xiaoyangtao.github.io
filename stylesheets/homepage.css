@@ -129,6 +129,110 @@ main .column:nth-child(2) { flex-grow: 2; }
     background: #B3E5FC;
 }
 
+/* ---------- year navigation ---------- */
+
+/* two columns: the years on the left, the entries on the right */
+.pub-body {
+    display: flex;
+    align-items: flex-start;
+    position: relative;
+}
+
+.pub-body > #pubs,
+.pub-body > #works {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+/* a rail of years beside the list. the years sit together as one compact
+   column and stay pinned under the tabs, so they are always reachable;
+   clicking one scrolls its heading up level with it */
+.year-nav {
+    flex: 0 0 auto;
+    align-self: flex-start;
+    position: sticky;
+    top: 72px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    width: 48px;
+    /* matches the first heading's top margin, so the rail starts level with
+       the first year it points at */
+    margin: 1.6rem 26px 0 0;
+    padding: 0;
+}
+
+.year-nav.hidden {
+    display: none;
+}
+
+/* the same box as a venue badge: 18px tall, 6px corners, label centred. the
+   label is light until you reach for it, then it firms up. the min-width keeps
+   the box from twitching as the weight changes, which would drag the dot */
+.year-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-width: 44px;
+    height: 18px;
+    padding: 0 7px;
+    appearance: none;
+    border: 0;
+    background: none;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    line-height: 1;
+    color: #9e9e9e;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: color .2s, background-color .2s;
+    white-space: nowrap;
+}
+
+/* the dot sits midway between the year and the heading it marks */
+.year-link::after {
+    content: "";
+    position: absolute;
+    right: -19px;
+    top: 50%;
+    width: 6px;
+    height: 6px;
+    margin-top: -3px;
+    border-radius: 50%;
+    background: #fff;
+    border: 1px solid #cfd6dd;
+    transition: background .2s, border-color .2s;
+}
+
+.year-link:hover {
+    color: #d81b60;
+    font-weight: 700;
+}
+
+.year-link:focus-visible {
+    outline: 2px solid #B3E5FC;
+    outline-offset: 1px;
+    font-weight: 700;
+}
+
+/* the year you are reading: filled exactly like a venue badge */
+.year-link.active {
+    color: #fff;
+    background: #013e7d;
+    font-weight: 700;
+}
+
+/* the dot fills in with the year it belongs to */
+.year-link.active::after {
+    background: #013e7d;
+    border-color: #013e7d;
+}
+
 /* ---------- publication / work entries ---------- */
 
 /* the year sits on the third level: below the Publications / Works / News /
@@ -143,6 +247,18 @@ main .column:nth-child(2) { flex-grow: 2; }
     margin: 1.6rem 0 0.4rem 0;
     padding-left: 10px;
     border-left: 2px solid #e6e6e6;
+    /* leaves room above the heading when the year nav scrolls to it */
+    scroll-margin-top: 72px;
+    transition: border-color .2s;
+}
+
+/* the year the reader is on: its rule thickens and takes the primary blue, so
+   the heading answers the lit year on the rail */
+.heading-year.active {
+    border-left-width: 3px;
+    border-left-color: #013e7d;
+    /* the rule grew by a pixel: give it back to the padding so the text stays */
+    padding-left: 9px;
 }
 
 .pub {
@@ -151,7 +267,10 @@ main .column:nth-child(2) { flex-grow: 2; }
     margin: 1rem 0;
 }
 
-.pub-group {
+/* the animation lives on the entry, not on the group: an animated element
+   becomes a containing block, and the group must stay transparent so the year
+   headings keep the list as their offset parent */
+.pub {
     animation: slide-down .2s ease-out;
 }
 
@@ -226,10 +345,15 @@ main .column:nth-child(2) { flex-grow: 2; }
 
 /* ---------- venue badge ---------- */
 
+/* a small solid tag. the box is fixed at 18px tall and the label is centred
+   inside it with flex, so a one-word venue and a long acronym sit the same */
 .badge {
-    display: inline-block;
-    min-width: 10px;
-    padding: 3px 7px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    height: 18px;
+    padding: 0 7px;
     font-size: 12px;
     font-weight: 700;
     line-height: 1;
@@ -238,16 +362,12 @@ main .column:nth-child(2) { flex-grow: 2; }
     white-space: nowrap;
     vertical-align: middle;
     background-color: #777;
-    border-radius: 10px;
+    border-radius: 6px;
     font-style: normal;
 }
 
 .badge-hkust {
     background-color: #013e7d;
-    display: inline-block;
-    height: 18px;
-    line-height: 14px;
-    margin-top: -4px;
 }
 
 .publisher-info {
@@ -303,6 +423,43 @@ main .column:nth-child(2) { flex-grow: 2; }
 
     .heading-year {
         padding-left: 10px;
+    }
+
+    /* on a narrow screen the rail cannot stand beside the list without
+       squeezing it, so it lies down above the entries and scrolls sideways */
+    .pub-body {
+        display: block;
+    }
+
+    .year-nav {
+        position: static;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        gap: 2px;
+        width: auto;
+        height: auto;
+        margin: 0 0 4px 0;
+        padding: 0 0 8px 0;
+        border-bottom: 1px solid #e6e6e6;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scrollbar-width: none;
+    }
+
+    .year-nav::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* the years lie in a row; the box keeps the badge look, only the dot
+       (which belongs to the vertical rail) steps aside */
+    .year-link {
+        position: static;
+    }
+
+    .year-link::after {
+        display: none;
     }
 
     .pub {
