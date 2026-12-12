@@ -2295,6 +2295,7 @@ a:hover {
 .degree {
   font-size: 12px;
   font-family: "Maven Pro", sans-serif;
+  /* same red as the award badge, so both signals of recognition read alike */
   color: #e31836;
 }
 

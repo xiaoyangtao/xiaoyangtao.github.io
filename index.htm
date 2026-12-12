@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Yang Shi</title>
   <meta name="description" content="Yang Shi is an Associate Professor at the College of Design and Innovation, Tongji University. His research focuses on human-computer interaction and data visualization for creativity augmentation.">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
 
   <script type="application/ld+json">
   {
@@ -35,7 +36,11 @@
   <link rel="stylesheet" href="stylesheets/homepage.css">
   <link rel="stylesheet" href="stylesheets/index.css">
 
-  <!-- data -->
+  <!-- data: four editable sections, then the aggregate object they build -->
+  <script src="assets/data/students.js"></script>
+  <script src="assets/data/news.js"></script>
+  <script src="assets/data/works.js"></script>
+  <script src="assets/data/publications.js"></script>
   <script src="assets/dataTemplate.json"></script>
 
   <!-- scripts -->
@@ -43,7 +48,7 @@
   <script src="js/angularTemplate.js"></script>
   <script src="js/homepage.js"></script>
 </head>
-<body ng-app="angularTemplate">
+<body id="top" ng-app="angularTemplate">
   <div ng-controller="AngularTemplateCtrl">
 
     <!-- header -->
@@ -181,6 +186,11 @@
         </div>
       </div>
     </div>
+
+    <footer class="site-footer">
+      <span>&copy; <span id="footer-year">2026</span> Yang Shi &middot; College of Design and Innovation, Tongji University</span>
+      <a href="#top">Back to top &uarr;</a>
+    </footer>
 
   </div>
 </body>

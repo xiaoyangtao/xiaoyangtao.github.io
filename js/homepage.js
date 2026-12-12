@@ -2,6 +2,15 @@ window.onload = ()=>{
     let allPubs = data.publications || [];
     let allWorks = data.works || [];
 
+    // the footer year follows the newest entry the owner actually published,
+    // not the visitor's clock: adding a 2027 paper is what moves it forward.
+    // the literal year in the markup is only a no-JS fallback.
+    let years = allPubs.concat(allWorks)
+        .map(item=>Number(item.year))
+        .filter(y=>Number.isFinite(y));
+    let footerYear = document.getElementById('footer-year');
+    if(footerYear && years.length) footerYear.textContent = Math.max.apply(null, years);
+
     // Each panel owns its own filter bar; the filter rules are shared.
     //   base  - asset folder for thumbnails, PDFs and posters
     //   badge - false hides the venue abbreviation (e.g. "CHI EA")
