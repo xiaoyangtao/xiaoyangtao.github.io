@@ -2,13 +2,13 @@ dataStudents = [
 		{
 			"degree": "PhD Students / Alumni",
 			"students": [
-				{
-					"name": "Jiayi Wei",
-					"degree": "PhD",
-					"year": "",
-					"placement": "",
-					"homepage": "https://wei-1014.github.io/"
-				},
+				// {
+				// 	"name": "Jiayi Wei",
+				// 	"degree": "PhD",
+				// 	"year": "",
+				// 	"placement": "",
+				// 	"homepage": "https://wei-1014.github.io/"
+				// },
 				{
 					"name": "Jiayang Li",
 					"degree": "PhD",
